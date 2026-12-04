@@ -1,0 +1,48 @@
+.card { background: #ffffff; border-radius: 6px; padding: 24px; text-align: center; box-shadow: 0 1px 4px rgba(0,0,0,.15); }
+.job { color: #666; margin-top: 0; }
+dl { display: grid; grid-template-columns: auto auto; gap: 6px 16px; justify-content: center; text-align: left; }
+dt { font-weight: bold; }
+dd { margin: 0; }
+.placeholder { color: #666; font-style: italic; }
+
+
+.btn-hire {
+  background-color: #198754;
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  margin-top: 15px;
+  transition: background-color 0.2s;
+}
+
+.btn-hire:hover {
+  background-color: #146c43;
+}
+
+.btn-hire:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-hire:disabled { opacity: 0.6; cursor: not-allowed; }
+
+
+.btn-delete {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  margin-top: 15px;
+  margin-left: 10px;
+  transition: background-color 0.2s;
+}
+.btn-delete:hover { background-color: #b02a37; }
+.btn-delete:disabled { opacity: 0.5; cursor: not-allowed; }

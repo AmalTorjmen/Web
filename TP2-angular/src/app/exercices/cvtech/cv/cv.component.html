@@ -1,0 +1,12 @@
+<div class="layout">
+  @if (cvs.isLoading()) {
+    <p class="col" role="status">Chargement des CVs…</p>
+  } @else {
+    <app-cv-list
+      class="col"
+      [cvs]="cvs.value()"
+      [selectedCv]="selectedCv()"
+      (selectCv)="onSelectCv($event)"
+    />
+  }
+</div>

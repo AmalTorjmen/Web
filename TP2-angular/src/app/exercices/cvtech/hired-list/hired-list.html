@@ -1,0 +1,22 @@
+@if (hiredCount() > 0) {
+  <section class="hired-container">
+    <h2>Liste des personnes embauchées</h2>
+    <p class="hired-count">Nombre de personnes embauchées : {{ hiredCount() }}</p>
+
+    <div class="hired-list">
+      @for (cv of hiredCvs(); track cv.id) {
+        <article class="hired-card">
+          <img [ngSrc]="cv.path || 'avatars/default.svg'" [alt]="cv.firstname + ' ' + cv.name"
+               width="75" height="75">
+          <div class="hired-info">
+            <h3>{{ cv.firstname }} {{ cv.name }}</h3>
+            <p>{{ cv.job }}</p>
+            <p>Âge : {{ cv.age }} ans</p>
+            <p>CIN : {{ cv.cin }}</p>
+            <button type="button" class="btn-delete" (click)="supprimer(cv)">Supprimer</button>
+          </div>
+        </article>
+      }
+    </div>
+  </section>
+}
